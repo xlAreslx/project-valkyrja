@@ -1,91 +1,69 @@
-# 🛡️ Project VALKYRJA — Clinical Continuity & Active Cyber-Defense Engine
+# 🛡️ Project VALKYRJA v1.6 — Regional Clinical Continuity & Active Cyber-Defense Engine
 
 [![Automated Clinical & Crypto CI](https://github.com/xlAreslx/project-valkyrja/actions/workflows/main.yml/badge.svg)](https://github.com/xlAreslx/project-valkyrja/actions)
-[![Live M.J.O.L.N.I.R. HUD](https://img.shields.io/badge/LIVE_HUD-M.J.O.L.N.I.R._Telemetry_Monitor-00e5ff.svg)](https://xlareslx.github.io/project-valkyrja/)
-[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-blue.svg)](https://www.python.org/)
-[![Architecture: Hexagonal](https://img.shields.io/badge/Architecture-Hexagonal%20%28Ports%20%26%20Adapters%29-success.svg)]()
-[![Cryptography: Zero-Copy 256-Bit RAM](https://img.shields.io/badge/Cryptography-Zero--Copy%20256--Bit%20RAM%20%7C%20HMAC--SHA256-indigo.svg)]()
-[![Compliance: EU NIS2 / SFS 2025:1506](https://img.shields.io/badge/Compliance-EU%20NIS2%20%7C%20Sweden%20SFS%202025%3A1506-005293.svg)]()
+[![Live M.J.O.L.N.I.R. HUD v1.6](https://img.shields.io/badge/LIVE_HUD-M.J.O.L.N.I.R._v1.6_Telemetry_Monitor-00e5ff.svg)](https://xlareslx.github.io/project-valkyrja/)
+[![Tests: 14/14 Passing](https://img.shields.io/badge/CI_Tests-14%2F14_Red--Team_Verified-00c853.svg)](https://github.com/xlAreslx/project-valkyrja/actions)
+[![Architecture: Hexagonal](https://img.shields.io/badge/Architecture-Hexagonal_%2810--Table_Merkle_Bunker%29-indigo.svg)]()
+[![Architect: Dr Luis De la rosa](https://img.shields.io/badge/Signed_By-Dr_Luis_De_la_rosa_%28MD%29-005293.svg)]()
+[![Compliance: NIS2 | Patientdatalagen | SS-EN 14065](https://img.shields.io/badge/Sweden-SFS_2025%3A1506_%7C_SFS_2008%3A355_%7C_SS--EN_14065-005293.svg)]()
 
-> **Bio-inspired active deception, lymphatic DDoS sinkholing, zero-copy 32-byte RAM cryptography, OT backup power resilience, and offline point-of-care survival across 12 acute clinical workflows.**
+> **Bio-inspired hospital cybersecurity exoskeleton: kernel-pinned 256-bit RAM cryptography, Zero-Trust BYOD & anti-theft perimeter guards, 10-Table Merkle offline survival, bilateral thermal/sterilization locks (Cryo, CEYE, Laundry & NICU), Placental Barrier shielding for legacy EHR/billing software, and Blue-Green zero-downtime updates.**
 
-🖥️ **Live Interactive Command Center (M.J.O.L.N.I.R. Telemetry HUD):**  
+🖥️ **Live Interactive Command Center (M.J.O.L.N.I.R. Telemetry HUD v1.6):**  
 👉 **[https://xlareslx.github.io/project-valkyrja/](https://xlareslx.github.io/project-valkyrja/)**
 
 ---
 
-## 🇸🇪 Svensk Sammanfattning (Exekutiv Översikt)
+## 🇸🇪 Svensk Sammanfattning (Exekutiv Översikt — v1.6)
 
-**Project VALKYRJA** är en modulär cybersäkerhets- och kontinuitetsplattform utvecklad specifikt för att skydda kritisk vårdinfrastruktur (akutmottagningar, intensivvård/IVA, neonatalvård, blodbanker, transplantationskirurgi, kliniska laboratorier samt reservkraft/OT-system) mot moderna ransomware-attacker, DDoS-överbelastning, dataexfiltrering och AI-driven röstkloning (*deepfakes*).
+**Project VALKYRJA v1.6** är en modulär cybersäkerhets- och kontinuitetsplattform byggd som ett *Hexagonalt Exoskelett* för att skydda regional sjukvårdsinfrastruktur (akutmottagningar, IVA, neonatalvård/UCIN, operationssalar, CEYE/sterilcentral, sjukhustvätteri, blodbanker, bilddiagnostik, ambulans-/helikopterflotta samt reservkraft) utan att ersätta sjukhusets befintliga journalsystem eller ekonomisystem.
 
-Systemet är konstruerat av en legitimerad läkare inom akutsjukvård och mjukvaruutvecklare för att lösa ett livshotande problem inom modern **HealthTech**: *Hur isolerar vi ett pågående dataintrång på millisekunder utan att orsaka "klinisk eller bioenergetisk ischemi" (driftstopp eller strömbortfall som äventyrar patientsäkerheten)?*
+Systemet är konstruerat av legitimerad akutläkare och mjukvaruutvecklare (**Dr Luis De la rosa**) för att isolera moderna ransomware-, DDoS-, BYOD- och supply-chain-attacker på millisekunder utan att orsaka *klinisk, termisk, bioenergetisk eller ekonomisk ischemi*:
 
-* **Efterlevnad av Cybersäkerhetslagen (SFS 2025:1506 / NIS2):** Automatiserad generering av tekniska incidentrapporter för tidig varning (<24 timmar till MSB / CERT-SE).
-* **Patientsäkerhet & Reservkraft vid nätverksbortfall (IVO / Lex Maria):** Lokalt krypterad *Fail-Safe Bunker* (SQLite med **B.I.O.F.O.A.M.** radnivå-HMAC) som säkerställer oavbruten tillgång (<1 ms latens) till 12 akuta kliniska flöden (inklusive kombinerat Cystatin C/Kreatinin eGFR vid hemodialys, ESC 0h/1h troponin-algoritm, mekanisk ventilation, organtransplantation och neonatal säkerhet), kryogen övervakning ($+22^\circ\text{C}$ till $-196^\circ\text{C}\text{ LN}_2$) samt autonom telemetri för **UPS-batterier och dieselreservkraftverk**.
-* **Dataskydd & Noll-exfiltrering (IMY / GDPR):** Aktiv vilseledning (*Protocol U.N.I.C.O.R.S.E.*), syntetisk *Honey-Data* med roterande kryptografiska vattenstämplar samt omedelbar radering av en 32-byte (256-bitars) RAM-nyckel (*Subroutine C.O.L.E. Crypto-Shredding*) vid kritiska intrångsförsök.
-
----
-
-## 🖥️ Live Interactive Demo: M.J.O.L.N.I.R. Multiparameter Telemetry HUD
-
-Experience the real-time clinical and cyber-defense state machine directly in your browser at **[https://xlareslx.github.io/project-valkyrja/](https://xlareslx.github.io/project-valkyrja/)**:
-
-* **`O.M.E.N.` Status Ring (*Operational Medical Emergency & Network-breach Indicator*):** Dynamic visual telemetry gear transitioning between **Green Homeostasis**, **Amber Active Deception**, and **Red Crimson O.M.E.N. Bunker** containment.
-* **`Subroutine C.O.L.E.` (*Cryptographic Overwrite & Local Erasure*):** Simulates sub-millisecond (`0.004 ms`) in-place `0x00` zero-filling of the 32-byte volatile RAM key buffer without leaving immutable copies on the Python heap.
-* **`B.I.O.F.O.A.M.` Seal (*Buffered In-memory Offline Failover & Organ-support Autonomous Matrix*):** Demonstrates real-time detection and blocking of silent SQLite iatrogenic tampering (e.g., unauthorized alteration of a trauma patient's blood group from `O-` to `AB+`).
-* **`J.A.C.K.` Bioenergetic Daemon (*Just-in-time Autonomous Clinical Keeper*):** Visualizes `0 ms` Online UPS bridging, `<10 s` ATS Diesel Generator takeover (`82.5h` autonomy), and automated non-vital load shedding.
+* **Cybersäkerhetslagen (SFS 2025:1506 / EU NIS2):** Automatiserad teknisk incidentrapportering (<24h till MSB / CERT-SE), *Zero-Copy* 32-byte RAM-nyckel låst i fysiskt minne (`mlock` / `VirtualLock`) samt omedelbar radering (`0x00` på `0.004 ms` via *Subroutine C.O.L.E.*).
+* **Patientdatalagen (SFS 2008:355) & Sammanhållen Journalföring:** Kompartmentaliserade subklinikvalv med kryptografiskt kvorum (Styrelse + Arkitektnyckel), smidigt läkaröverlämnande vid remiss/återbesök och *Break-the-Glass* (*Nödöppning*) med full spårbarhet.
+* **Patientsäkerhet, Sterilisering & Tvätteri (IVO / Lex Maria / SS-EN 14065):** Lokal 10-tabells **B.I.O.F.O.A.M.** Merkle-bunker (<1 ms latens) med bilaterala temperaturgränser ($[T_{\min}, T_{\max}]$) för blodbank/kryo ($+22^\circ\text{C}$ till $-196^\circ\text{C}$), CEYE-autoklaver ($134\text{–}137^\circ\text{C}$), diskdesinfektorer, värmeskåp ($\le 40^\circ\text{C}$), sjukhustvätteri (**SS-EN 14065**), samt strålvärmare och ljusbehandling på neonatalavdelning.
+* **Noll driftstopp & Ekonomisk Kontinuitet:** *Placental Barrier* skyddar befintliga journalsystem och faktureringssystem mot sårbarheter med virtuell patchning och köar kryptografiskt signerade **ICD-10/CIE-10**-ersättningskapslar offline, medan *Blue-Green*-uppdateringar rullas ut i produktion på `<1 ms` med `0.0 ms` kliniskt avbrott.
 
 ---
 
-## 🧬 Named Tactical Protocols (Core Bio-Inspired Architecture)
+## 🖥️ Live Interactive Demo: M.J.O.L.N.I.R. Telemetry HUD v1.6
 
-Project VALKYRJA translates human survival physiology (**hemostasis, lymphatic drainage, mitochondrial bioenergetics, and innate/adaptive immunity**) into four specialized defensive protocols:
+Test all defensive layers interactively in your browser at **[https://xlareslx.github.io/project-valkyrja/](https://xlareslx.github.io/project-valkyrja/)**:
 
-| Protocol Codename | Official Engineering Acronym | Physiological & Technical Function |
+1. **DDoS Micro-Burst (`<10ms`)**: Triggers the bounded-FIFO Lymphatic Blackhole Sinkhole (`/dev/null`) while keeping single-use JTI Selectin clinical traffic at 0 ms jitter.
+2. **Protocol U.N.I.C.O.R.S.E. Maze**: Traps intruders inside a zero-disk procedural Mirror Labyrinth seeded with rolling Barium watermarks.
+3. **Tier-4 Breach (`Subroutine C.O.L.E.` + Bunker)**: Overwrites the 32-byte RAM key in-place with `0x00`, severs external networking, and engages **J.A.C.K.** Diesel Island Mode.
+4. **B.I.O.F.O.A.M. 10-Table Merkle Guard**: Simulates silent SQLite tampering (`O-` to `AB+`) and blocks display before an iatrogenic transfusion occurs.
+5. **BYOD Rogue Laptop + Anti-Theft Wipe**: Demonstrates `802.1X` wall-port shutdown, Sinkhole VLAN quarantine for infected phones, and `>120s` perimeter-hypoxia `0x00` cache erasure on stolen hospital tablets.
+6. **CEYE / DERS & Placental CIE-10 Shield**: Blocks an under-temp autoclave (`58°C`), an overheated IV cabinet (`49°C`), a remote Wi-Fi infusion overdose, and isolates compromised billing while sealing offline CIE-10 claims.
+7. **Chaos Drill + Signed Blue-Green mRNA Patch**: Arms a controlled training drill (`CHAOS_TRAINING_VULNERABILITY_MODE`) and hot-patches it live in `<1 ms` using **`Dr Luis De la rosa`**'s cryptographic signature.
+
+---
+
+## 🧬 Core Bio-Inspired Tactical Architecture
+
+| Subsystem / Protocol | Physiological Model | Technical Security & Clinical Function |
 | :--- | :--- | :--- |
-| **`Protocol S.O.F.I.A.`** | **S**afeguarded **O**ffline **F**ailover for **I**nfant & **A**cute-care | **NICU (UCIN), Nursery & Maternal Protection:** Generates offline-verifiable `HMAC-SHA256` tokens pairing Mother-Newborn wristbands during network blackouts, locks neonatal gram-weight micro-dosing, and guards obstetric *Code Mater* ($\text{MgSO}_4$ toxicity/Rh). |
-| **`Protocol G.A.L.A.`** | **G**uarded **A**utonomous **L**ocal-bunker **A**rchitecture | **12-Pillar Point-of-Care Survival, Cryo & OT Power Watchdog:** Maintains sub-5ms local SQLite continuity across ER, ICU, Hemodialysis, Transplant OR, a 5-tier Thermo-Cryogenic matrix ($+22^\circ\text{C}$ down to $-196^\circ\text{C}$), and isolated UPS/Diesel Generator load shedding. |
-| **`Protocol U.N.I.C.O.R.S.E.`** | **U**nending **N**ested **I**llusion & **C**ryptographic **O**bfuscation **R**eflective **S**andbox **E**ngine | **Infinite Mirror Labyrinth & Barium Watermarking:** Traps intruders exploring the system inside a deterministic, procedural RAM filesystem of infinite depth seeded with time-rotating steganographic watermarks (`TRC-XXXX`). |
-| **`Protocol S.I.E.R.R.A.`** | **S**ub-millisecond **I**n-memory **E**phemeral **R**AM **R**evocation & **A**udit | **32-Byte RAM Crypto-Shredding & Clinical Locks:** Overwrites the 256-bit master key in volatile RAM with `0x00` in **<1 ms** upon Tier-4 breaches (*Subroutine C.O.L.E.*), executes offline clinical safety locks (ESC 0h/1h, Swedish Cystatin C eGFR, DKA Insulin-$K^+$ lock), and compiles the NIS2 dossier. |
+| **`Protocol S.I.E.R.R.A.` & `Subroutine C.O.L.E.`** | Ephemeral Cellular Apoptosis | Kernel-pinned (`mlock`/`VirtualLock`) zero-copy `bytearray(32)` key overwritten with `0x00` in `<1 ms`, clinical hard-stops (ESC 0h/1h Troponin, Swedish Cystatin C eGFR, DKA Insulin-$K^+$), and NIS2 dossier generation. |
+| **`Protocol G.A.L.A.` & `B.I.O.F.O.A.M.`** | Homeostasis & Coagulation | Sub-5ms offline SQLite Survival Bunker sealed by row-level HMACs + a **10-Table Merkle Manifest** detecting column edits (`UPDATE`) and surgical deletions (`DELETE`). |
+| **`Protocol S.O.F.I.A.`** | Maternal-Fetal Protection | Offline `HMAC-SHA256` Mother-Infant wristband dyad lock, gram-weight neonatal micro-infusion guard, radiant warmer skin servocontrol ($36.5\text{–}37.3^\circ\text{C}$), and phototherapy irradiance guard ($30\text{–}50\ \mu\text{W/cm}^2/\text{nm}$). |
+| **`Protocol U.N.I.C.O.R.S.E.` & Lymphatic Drain** | Lymphatic Filtration & Decoys | Infinite procedural RAM labyrinth, rolling Barium canaries (`TRC-XXXX`), bounded-FIFO sub-10ms DDoS sinkhole, `asyncio.Semaphore(256)` Slowloris cap, and single-use JTI Selectin headers. |
+| **`ZeroTrustBYODAirlock` & `DeadMansHeartbeat`** | Mucosal IgA Immunity & Hypoxia | `802.1X` Ethernet shutdown for rogue laptops, 0-byte-disk Pixel-Streaming BYOD sessions, mutual HMAC AP beacons against Evil-Twin Wi-Fi, and automatic `0x00` cache wipe if stolen assets lose hospital SSID pulse for `>120 s`. |
+| **`Placental Barrier` & `Blue-Green Updater`** | Placental Exchange & Mitosis | Virtual patching in front of legacy EHR/billing apps, Precapillary Sphincter isolating accounting without touching ICU, Shannon-entropy (`>7.2`) Anti-Reflux Valve, offline signed **CIE-10** claim queue, and `0.0 ms` downtime upgrades signed exclusively by **`Dr Luis De la rosa`**. |
 
 ---
 
-## 🛡️ Defense Against DDoS & High-Frequency Saturation (Lymphatic Sinkhole)
+## 🏥 v1.6 Hospital-Wide Coverage Matrix
 
-To prevent volumetric or application-layer **DDoS micro-bursts** from exhausting server sockets inside the Tarpit, `core/1_deception_barium_engine.py` implements a **Hardened Lymphatic Drainage & Selectin Priority Architecture**:
-
-1. **60s Anti-Replay Selectin Priority Lane (*Zero-Latency Clinical Bypass*):** Legitimate hospital terminals attach a time-bound hardware HMAC header (`SEL-{window}-{hmac}`). Validated in nanoseconds and protected against packet replay (>60s expiration), authentic clinical traffic bypasses throttling via a dedicated QoS lane.
-2. **Bounded FIFO Cache & Cadence Filter ($\Delta t < 10\text{ ms}$) -> Bottomless Pit Sinkhole:** Tracks up to 10,000 active IPs in a bounded `OrderedDict` (preventing spoofed-IP RAM exhaustion) and drops unverified sub-10ms micro-bursts into a zero-memory **Blackhole Sinkhole (`/dev/null`)**.
-3. **Autonomous Local Failover:** If an external ISP pipe is completely saturated, local hospital branches operate autonomously on **Protocol G.A.L.A.** and **Protocol S.O.F.I.A.** with zero clinical downtime.
-
----
-
-## ⚡ Bioenergetic OT Resilience: Electrical Grid, UPS & Backup Generators
-
-Modeling **cellular ATP bioenergetics and hemodynamic centralization**, `adapters/4_local_clinical_bunker.py` monitors and protects critical hospital power infrastructure offline:
-
-* **0 ms Phosphocreatine Buffer (*Online Double-Conversion UPS & OR Isolated Power Systems*):** Monitors real-time battery autonomy and Surgical Isolated Power Panels (IPS) feeding ICU mechanical ventilators, ECMO, infusion pumps, and NICU incubators.
-* **<10 s Anaerobic Glycolysis Failover (*Automatic Transfer Switch [ATS] & Diesel Generators*):** Tracks ATS closure latency, 400V/50.0 Hz phase stability, and physical **Diesel Fuel Tank Reserves** converted into exact hours of autonomous hospital survival (72h+ Nordic civil preparedness standard).
-* **Hemodynamic Centralization (*Automated Non-Clinical Load Shedding*):** Executed via `evaluate_bioenergetic_power_and_shed_loads()`. Automatically sheds administrative offices, cafeterias, and non-essential HVAC to concentrate **100% of electrical capacity on Emergency Red Outlets**.
-
----
-
-## 🏥 The 12 Acute Clinical Pillars Protected Offline
-
-When external connectivity is severed to contain ransomware, `adapters/4_local_clinical_bunker.py` and `core/2_clinical_nis2_flowchart.py` preserve decision support and vital records across 12 time-critical areas:
-
-1. **Acute Coronary Syndrome (ESC 0h/1h Pathway):** High-sensitivity Troponin (`hs-cTnT`) serial delta calculation for immediate NSTEMI Rule-In/Rule-Out.
-2. **Nephrology & Active Hemodialysis / CRRT:** Swedish standard combined **Cystatin C + Creatinine eGFR**, Urea, lethal hyperkalemia ($K^+ \ge 6.5\text{ mmol/L}$) alerts, and ultrafiltration targets.
-3. **Acute Liver Failure & Hepatic Encephalopathy:** Venous Ammonia ($\text{NH}_3$), MELD-Na score, West Haven grading, INR, and variceal bleed octreotide/terlipressin locks.
-4. **Adult ICU & Invasive Mechanical Ventilation:** Lung-protective ventilation telemetry (Driving Pressure $\Delta P < 15\text{ cmH}_2\text{O}$, $P_{\text{plat}}$, PEEP, $\text{PaO}_2/\text{FiO}_2$ Kirby index).
-5. **Operating Rooms & Organ Transplantation (*Scandiatransplant*):** Immutable graft **Cold Ischemia Timer**, ABO/HLA crossmatch verification, and induction immunosuppression.
-6. **NICU (UCIN) & Nursery (*Protocol S.O.F.I.A.*):** Cryptographic Mother-Infant wristband dyad lock, gram-based micro-infusion guard, incubator thermoregulation, and bilirubin curves.
-7. **Acute Ischemic Stroke (*Code Stroke*):** Mandatory **DOAC / Anticoagulant hard-stop lock** (Apixaban/Rivaroxaban/INR) prior to IV thrombolysis (tPA/Tenecteplase).
-8. **Major Trauma & Massive Transfusion:** Uncrossmatched O-Negative reserve, irregular antibodies (*Anti-Kell/Duffy*), ionized calcium ($Ca^{2+}$), lactate, and fibrinogen.
-9. **Sepsis-3 & Multidrug-Resistant Pathogens:** Historical **MRSA / ESBL (BLEE) / Carbapenemase** colonization alerts, lethal allergies, and norepinephrine titration.
-10. **Obstetric Emergencies (*Code Mater*):** Severe preeclampsia $\text{MgSO}_4$ toxicity guard, postpartum hemorrhage fibrinogen alerts, and Rh isoimmunization.
-11. **Endocrine Crises (Diabetic Ketoacidosis - DKA):** Automated **Insulin-Potassium Safety Lock** (strictly blocks IV insulin initiation if serum $K^+ < 3.3\text{ mmol/L}$).
-12. **Acute Oncology, Cryogenics ($+22^\circ\text{C}$ to $-196^\circ\text{C}$) & OT Backup Power:** High-dose Methotrexate rescue clocks, febrile neutropenia alerts, thermal telemetry down to **$-196^\circ\text{C}$** ($\text{LN}_2$ stem cells/grafts), and **UPS / Diesel Generator failover protection**.
+* **12 Acute Clinical Pillars Offline:** Trauma/MTP, ACS (ESC 0h/1h), Nephrology/CRRT (Cystatin C + Creatinine eGFR), Hepatic Encephalopathy, Adult ICU Mechanical Ventilation, Organ Transplant Cold Ischemia, Code Stroke (DOAC Lock), Sepsis-3/MDR, Code Mater ($\text{MgSO}_4$/Rh), DKA ($K^+$ Lock), Acute Oncology, and Cryogenics/OT Power.
+* **6-Area Biomedical IoMT & Bilateral Thermal Matrix ($[T_{\min}, T_{\max}]$):**
+  * **Blood Bank & Cryo:** RBCs ($+2\text{ to }+6^\circ\text{C}$, freezing hemolysis guard), Platelets ($+20\text{ to }+24^\circ\text{C}$), FFP ($-40\text{ to }-25^\circ\text{C}$), ULT ($-90\text{ to }-70^\circ\text{C}$), $\text{LN}_2$ ($-200\text{ to }-150^\circ\text{C}$), plus signed **N+1 maintenance handover**.
+  * **CEYE & Laundry (SS-EN 14065):** Pre-vac autoclaves ($134\text{–}137^\circ\text{C}$, $3.0\text{–}3.4\text{ bar}$), 2-phase washer-disinfectors ($30\text{–}43^\circ\text{C}$ enzymatic / $85\text{–}93^\circ\text{C}$ thermal), IV warming cabinets ($36\text{–}40^\circ\text{C}$), barrier laundry washers ($71\text{–}85^\circ\text{C}$), and dryer fire limits ($\le 180^\circ\text{C}$).
+  * **ICU, OR, ER, Diagnostics & Wards:** Infusion pump **DERS** lock blocking remote Wi-Fi rate overrides, **Sealed OR Island Mode** for anesthesia workstations & electric surgical tables, **HMAC-signed 12-lead ECG traces**, defibrillator/transport ventilator telemetry, and read-only electric ward bed scales.
+* **Regional Subsidiary Federation, EMS Fleet & Workforce HLA Matrix:**
+  * **Phagocytic CDR & Lossless 16-Bit DICOM:** Disarms Trojans/macros from inter-clinic lab payloads and DICOM headers while preserving 100% of diagnostic Hounsfield voxel matrices.
+  * **Governance & Continuity:** Branch-bound activation licenses (`ARCHITECT_DR_LUIS_DE_LA_ROSA`), Board + Architect sub-clinic vault quorum, seamless *Sammanhållen journalföring* physician handover, EMS ambulance/helicopter Pit-Stop & blood rendezvous routing, and least-privilege HLA scopes for permanent staff, laundry/sanitation/cafeteria contractors, and auto-expiring sporadic/locum workers.
 
 ---
 
@@ -94,19 +72,19 @@ When external connectivity is severed to contain ransomware, `adapters/4_local_c
 ```text
 project-valkyrja/
 ├── .github/workflows/
-│   └── main.yml                           # Automated GitHub Actions CI (6/6 Red-Team Tests + Sim)
+│   └── main.yml                           # Automated CI: 14/14 Red-Team Tests + 6-Stage v1.6 Sim
 ├── docs/
-│   └── index.html                         # Live Interactive M.J.O.L.N.I.R. Telemetry HUD (GitHub Pages)
-├── core/                                  # UNIVERSAL SECURITY & DECISION CORE (80%)
-│   ├── 1_deception_barium_engine.py       # Tarpit, Barium, Protocol UNICORSE & Hardened DDoS Filter
-│   ├── 2_clinical_nis2_flowchart.py       # Protocol SIERRA, Subroutine COLE 32B Key & Clinical Locks
-│   ├── 3_verbal_shield_mhc1.py            # 60s Rolling Verbal TOTP against AI Voice Cloning
-│   └── ports_future_expansions.py         # Hexagonal Protocol Interfaces (Shamir 3-of-5, Vaccines)
-├── adapters/                              # DOMAIN-SPECIFIC ADAPTERS (20%)
-│   └── 4_local_clinical_bunker.py         # Protocols GALA & SOFIA, BIOFOAM HMAC & J.A.C.K. Power Guard
-├── tests/                                 # AUTOMATED VERIFICATION SUITE
-│   └── test_core_defenses.py              # 6/6 Unit & Red-Team Hardening Tests
-└── 5_valkyrja_dashboard_demo.py           # Unified Command Center & End-to-End Breach Simulator
+│   └── index.html                         # Live Interactive M.J.O.L.N.I.R. v1.6 HUD (GitHub Pages)
+├── core/                                  # DOMAIN-AGNOSTIC SECURITY & GOVERNANCE CORE
+│   ├── 1_deception_barium_engine.py       # Tarpit, UNICORSE, JTI DDoS, BYOD Airlock & Dead-Man Wipe
+│   ├── 2_clinical_nis2_flowchart.py       # SIERRA, COLE 32B mlock, Licensing, Blue-Green & Chaos Mode
+│   ├── 3_verbal_shield_mhc1.py            # 60s Rolling Verbal MHC-I TOTP against AI Voice Cloning
+│   └── ports_future_expansions.py         # Hexagonal Protocol Interfaces (Shamir, Digital Vaccines)
+├── adapters/                              # CLINICAL, BIOMEDICAL, EMS & LEGACY EXOSKELETON ADAPTERS
+│   └── 4_local_clinical_bunker.py         # 10-Table Merkle Bunker, CEYE/Laundry/NICU, Placental Barrier & Federation
+├── tests/                                 # AUTOMATED RED-TEAM & CLINICAL VERIFICATION SUITE
+│   └── test_core_defenses.py              # 14/14 Unit, Cryptographic & Biomedical Safety Tests
+└── 5_valkyrja_dashboard_demo.py           # Unified 6-Stage v1.6 Command Center Simulator
 ```
 
 ---
@@ -118,17 +96,17 @@ project-valkyrja/
 git clone https://github.com/xlAreslx/project-valkyrja.git
 cd project-valkyrja
 
-# 2. Run the automated cryptographic, Red-Team & clinical test suite (6/6 tests)
+# 2. Run the full 14-test cryptographic, Red-Team, BYOD & clinical safety suite
 python -m unittest discover -s tests -p "test_*.py" -v
 
-# 3. Execute the full 4-stage M.J.O.L.N.I.R. Command Center & Swedish NIS2 simulation
+# 3. Execute the 6-stage M.J.O.L.N.I.R. v1.6 end-to-end simulation
 python 5_valkyrja_dashboard_demo.py
 ```
 
 ---
 
-## 👨‍⚕️👨‍💻 About the Author
+## 👨‍⚕️👨‍💻 About the Architect
 
-**Dr. Luis Antonio Aburto De la Rosa (MD)**  
-*Licensed Physician (Emergency Medicine) & Software Development Engineering Candidate*  
-Designing resilient clinical continuity architectures, applied cryptographic defenses, and point-of-care safety systems aligned with European and Swedish healthcare standards (**EU NIS2 / SFS 2025:1506, HL7 FHIR, IVO Lex Maria**).
+**Dr Luis De la rosa (MD)** — `ARCHITECT_DR_LUIS_DE_LA_ROSA`  
+*Licensed Physician (Emergency Medicine) & Software Development Engineering Student*  
+Designing bio-inspired clinical continuity architectures, zero-downtime hospital cyber-defense engines, and point-of-care safety frameworks aligned with European and Swedish healthcare regulations (**EU NIS2 / SFS 2025:1506, Patientdatalagen SFS 2008:355, SS-EN 14065, IVO Lex Maria**).
