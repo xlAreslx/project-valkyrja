@@ -105,6 +105,23 @@ python 5_valkyrja_dashboard_demo.py
 
 ---
 
+## 🔍 Known PoC Limitations & Production Hardening Roadmap
+
+By design, **Project VALKYRJA v1.6** runs exclusively on the **Python Standard Library** (zero external dependencies) to guarantee portability and deterministic CI verification. A self-directed Red-Team audit of this Proof of Concept identified six explicit architectural boundaries that must be hardened prior to regulated hospital deployment (**EU MDR / CE Marking / NIS2 production**):
+
+| Area | Current PoC Implementation | Identified Red-Team Vector | Production Hardening Target |
+| :--- | :--- | :--- | :--- |
+| **1. Licensing & Update Signing** | Symmetric `HMAC-SHA256` with environment keys and test fallbacks. | Compromising a single peripheral node exposes the shared secret, enabling forged Blue-Green upgrades or licenses. | Migrate to asymmetric PKI (**Ed25519**): hospital nodes hold only the offline-verified **public key**, while the private signing key remains air-gapped with `ARCHITECT_DR_LUIS_DE_LA_ROSA`. Remove all fallback seeds. |
+| **2. Anti-Reflux Entropy Gate** | Shannon entropy threshold (`> 7.2 bits/byte`) on incoming central EHR syncs. | Base64-encoded ransomware (`≤ 6.0 bits/byte`) evades detection, while legitimate compressed payloads (GZIP/DICOM) trigger false-positive isolation. | Replace heuristic entropy checks with strict **HL7 FHIR / JSON schema validation**, cryptographic origin attestation, and behavioral write-rate anomaly detection. |
+| **3. Bunker Integrity & Key Isolation** | `query_emergency_survival_snapshot()` flags tampered rows in metadata while returning query payloads; `BIOFOAM_ROW_SECRET` resides in the same OS process as SQLite. | A UI ignoring the integrity boolean could render tampered ABO/Rh data (*fail-open*); local RCE could read the key and re-seal altered rows. | Enforce strict **fail-closed** exceptions blocking payload return on any Merkle mismatch, and offload Merkle root signing to an isolated hardware **TPM 2.0 / HSM**. |
+| **4. Virtual Patching & Lab CDR** | Regex blacklist inspection for SQLi/script payloads and string sanitization. | Obfuscated payloads (inline SQL comments, double encoding) bypass regex signatures. | Enforce **strict typed allow-lists** (e.g., casting lab analytes strictly to `float`/`Decimal` with physiological bounds) and protocol-aware WAF/AST parsers. |
+| **5. RAM Cryptography & Heap Residue** | Kernel-locked `bytearray(32)` (`mlock`/`VirtualLock`) with `PBKDF2` + `XOR` stream. | Custom stream encryption is unsuitable for regulated audits; immutable Python `bytes` objects created during encrypt/decrypt remain in heap memory until GC. | Replace with audited native C/Rust AEAD (**AES-256-GCM** or **ChaCha20-Poly1305**) using zeroing secure-memory allocators (`libsodium` / `cryptography`). |
+| **6. Honey-Stream & NAT Rate-Limiting** | Tarpit capped at 256 slots, while the `GET` honey-data generator runs unbounded; `< 10 ms` DDoS filter tracks source IP only. | Asymmetric CPU/socket exhaustion via concurrent `GET` floods; hospital NAT routers sharing one IP across clinical terminals risk collateral blocking. | Apply shared concurrency caps to all deception streams and enforce rate-limiting per **mTLS client certificate** at the kernel/network layer (**eBPF / XDP**). |
+
+> **Release Freeze Notice:** Version **v1.6** is officially frozen as a verified reference architecture (`14/14 CI checks passing`). Future work will focus on native production adapters or separate domain projects.
+
+---
+
 ## 👨‍⚕️👨‍💻 About the Architect
 
 **Dr Luis De la rosa (MD)** — `ARCHITECT_DR_LUIS_DE_LA_ROSA`  
